@@ -15,13 +15,13 @@ I also do graphic design and video editing, and I lead the promotion and design 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhmtcanaykn/vywo"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/vywo-still.webp"><img src="assets/projects/vywo.webp" width="100%" alt="A link is pasted into the VYWO prototype, previewed and added to the queue"></picture></a>
+      <a href="https://github.com/mhmtcanaykn/vywo"><picture><img src="assets/projects/vywo.webp" width="100%" alt="A link is pasted into the VYWO prototype, previewed and added to the queue"></picture></a>
       <h3><a href="https://github.com/mhmtcanaykn/vywo">VYWO</a></h3>
       <p><b>In progress.</b> An open-source media download manager for the desktop. The prototype runs the whole interface on sample data; it does not download real media yet.</p>
       <p><sub><b>JavaScript</b>, 240 automated tests, MIT</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhmtcanaykn/metin2-okey-helper"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/okey-helper-still.webp"><img src="assets/projects/okey-helper.webp" width="100%" alt="Okey Helper plays a demo game and suggests a move for every hand"></picture></a>
+      <a href="https://github.com/mhmtcanaykn/metin2-okey-helper"><picture><img src="assets/projects/okey-helper.webp" width="100%" alt="Okey Helper plays a demo game and suggests a move for every hand"></picture></a>
       <h3><a href="https://github.com/mhmtcanaykn/metin2-okey-helper">Okey Helper</a></h3>
       <p>Reads a card game from the screen and suggests the next move. It simulates 6,400 futures per move and answers in about 0.09 seconds.</p>
       <p><sub><b>Python</b>, numba, computer vision, MIT</sub></p>
@@ -29,13 +29,13 @@ I also do graphic design and video editing, and I lead the promotion and design 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhmtcanaykn/video-downloader"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/video-downloader-still.webp"><img src="assets/projects/video-downloader.webp" width="100%" alt="Two downloads running side by side in Video Downloader"></picture></a>
+      <a href="https://github.com/mhmtcanaykn/video-downloader"><picture><img src="assets/projects/video-downloader.webp" width="100%" alt="Two downloads running side by side in Video Downloader"></picture></a>
       <h3><a href="https://github.com/mhmtcanaykn/video-downloader">Video Downloader</a></h3>
       <p>Desktop app with a one-click browser extension. It downloads several videos at once and fetches each stream in up to 16 parallel parts.</p>
       <p><sub><b>Python</b>, JavaScript, yt-dlp, MIT</sub></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mhmtcanaykn/CENG305-Page-Replacement-Simulator"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/page-replacement-still.webp"><img src="assets/projects/page-replacement.webp" width="100%" alt="An LRU trace with three frames filling in step by step, page faults in purple and hits in yellow"></picture></a>
+      <a href="https://github.com/mhmtcanaykn/CENG305-Page-Replacement-Simulator"><picture><img src="assets/projects/page-replacement.webp" width="100%" alt="An LRU trace with three frames filling in step by step, page faults in purple and hits in yellow"></picture></a>
       <h3><a href="https://github.com/mhmtcanaykn/CENG305-Page-Replacement-Simulator">Page Replacement Simulator</a></h3>
       <p>Traces and compares the FIFO, LRU, OPT, CLOCK and AGING algorithms on any reference string, and counts page faults and write-backs.</p>
       <p><sub><b>Java 8</b>, standard library only</sub></p>
