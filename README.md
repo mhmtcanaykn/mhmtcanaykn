@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Mehmet Can Aykan. Desktop tools, simulations and websites."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp"><img src="assets/banner-light.webp" width="100%" alt="Mehmet Can Aykan. Desktop tools, simulations and websites."></picture>
 
 <p>
   <a href="https://www.linkedin.com/in/mhmtcanaykn/"><img src="assets/icons/linkedin.svg" height="36" alt="LinkedIn"></a>
